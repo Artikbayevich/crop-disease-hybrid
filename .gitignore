@@ -1,0 +1,8 @@
+runs/
+splits/
+figures/
+*.pt
+*.npy
+__pycache__/
+*.zip
+../data/

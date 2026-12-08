@@ -1,0 +1,22 @@
+A,B,"A to'g'ri, B xato","B to'g'ri, A xato",p-qiymat
+field_convnext,resnet50,95,7,7.849647205790365e-21
+field_resnet50,resnet50,77,5,1.2046380153120002e-17
+field_convnext,efficientnetv2_s_seg,79,7,1.5200508481866846e-16
+field_effv2s,resnet50,83,9,3.92329808797417e-16
+field_effv2s_seg,resnet50,76,10,1.0494057384312134e-13
+field_effv2s_seg,efficientnetv2_s_seg,55,5,1.0382663478969434e-11
+field_effv2s,efficientnetv2_s_seg,69,11,2.0495153187175896e-11
+field_convnext_seg,resnet50,88,20,2.3222098297326027e-11
+field_resnet50,efficientnetv2_s_seg,69,13,2.255847494246734e-10
+field_convnext_seg,efficientnetv2_s_seg,66,14,3.1365426901467503e-09
+field_convnext,field_effv2s_seg,32,10,0.0009406740282429382
+field_convnext,field_convnext_seg,29,9,0.0016580525261815637
+field_convnext,field_effv2s,23,9,0.020061607006937265
+field_convnext,field_resnet50,31,15,0.02589608179323477
+efficientnetv2_s_seg,resnet50,31,15,0.02589608179323477
+field_effv2s,field_effv2s_seg,24,16,0.26818725105476915
+field_convnext_seg,field_effv2s,22,28,0.47988766169832786
+field_effv2s_seg,field_resnet50,22,28,0.47988766169832786
+field_convnext_seg,field_resnet50,30,34,0.7079807541347641
+field_effv2s,field_resnet50,19,17,0.8679394004284404
+field_convnext_seg,field_effv2s_seg,21,19,0.8746293123804207
